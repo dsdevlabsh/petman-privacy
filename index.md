@@ -1,9 +1,9 @@
 ---
 layout: default
-title: Privacy Policy
+title: Privacy Policy — PetMan
 ---
 
-**Last updated: 22 April 2026**
+**Last updated: 11 June 2026**
 
 This Privacy Policy describes how Andre D. Lopes Santos ("we", "us", or "our") handles information in connection with the PetMan mobile application (the "App").
 
@@ -17,7 +17,7 @@ When you sign in to the App, we collect the authentication credentials you provi
 
 ### Location Data
 
-With your permission, the App accesses your device's location to show nearby veterinary clinics and animal parks. Location data is used in real time to display relevant results and is not stored on our servers or shared with third parties.
+With your permission, the App accesses your device location to show nearby veterinary clinics and animal parks. Location data is used in real time to display relevant results and is not stored on our servers or shared with third parties.
 
 You can revoke location permission at any time through your device settings.
 
@@ -29,7 +29,7 @@ Information you enter about your pets (name, breed, age, health records, etc.) i
 
 If you subscribe to PetMan Pro, your purchase is processed by the Apple App Store or Google Play Store. We use RevenueCat to manage subscription status. RevenueCat receives a pseudonymous user identifier and purchase receipt to verify your subscription. We do not have access to your payment details (credit card number, billing address, etc.).
 
-* RevenueCat's Privacy Policy: [https://www.revenuecat.com/privacy/](https://www.revenuecat.com/privacy/)
+* RevenueCat Privacy Policy: [https://www.revenuecat.com/privacy/](https://www.revenuecat.com/privacy/)
 
 ## 2. Information Stored on Your Device
 
@@ -39,9 +39,9 @@ Certain preferences and authentication tokens are stored securely on your device
 
 We use the information described above solely to:
 
-- Provide and maintain the App's features (account management, pet profiles, nearby services)
+- Provide and maintain the App features (account management, pet profiles, nearby services)
 - Verify your subscription status
-- Improve the App's functionality
+- Improve the App functionality and fix bugs
 
 We do not sell, rent, or share your personal information with third parties for marketing purposes.
 
@@ -53,16 +53,16 @@ The App uses the following third-party services:
 |---------|---------|---------------|
 | Supabase | Authentication and data storage | [https://supabase.com/privacy](https://supabase.com/privacy) |
 | RevenueCat | Subscription management | [https://www.revenuecat.com/privacy/](https://www.revenuecat.com/privacy/) |
-| Apple App Store | App distribution and payments | [https://www.apple.com/legal/privacy/](https://www.apple.com/legal/privacy/) |
-| Google Play Store | App distribution and payments | [https://policies.google.com/privacy](https://policies.google.com/privacy) |
+| Apple App Store | App distribution and in-app purchases | [https://www.apple.com/legal/privacy/](https://www.apple.com/legal/privacy/) |
+| Google Play Store | App distribution and in-app purchases | [https://policies.google.com/privacy](https://policies.google.com/privacy) |
 
 ## 5. Data Retention and Deletion
 
-You may delete your account at any time from within the App. When you delete your account, all associated data (pet profiles, preferences) is permanently removed from our servers.
+You may delete your account at any time from within the App. When you delete your account, all associated data (pet profiles, health records, preferences) is permanently removed from our servers within 30 days.
 
-## 6. Children's Privacy
+## 6. Children Privacy
 
-The App is suitable for general audiences. We do not knowingly collect personal information from children under 13. If you believe a child has provided us with personal information, please contact us so we can delete it.
+The App is intended for general audiences. We do not knowingly collect personal information from children under 13 (or under 16 in the EU/EEA). If you believe a child has provided us with personal information, please contact us so we can delete it promptly.
 
 ## 7. Your Rights Under GDPR (EU / EEA / UK Users)
 
@@ -85,8 +85,10 @@ If we make material changes to this Privacy Policy, we will update it here and r
 
 ## 10. Contact Us
 
-If you have questions about this Privacy Policy, please contact:
+If you have questions about this Privacy Policy or would like to exercise any of your rights, please contact:
 
-Andre D. Lopes Santos
-Email: dsdevlabsh@gmail.com
+**Andre D. Lopes Santos**
+Email: [dsdevlabsh@gmail.com](mailto:dsdevlabsh@gmail.com)
 Country: Portugal
+
+For general support, visit our [support page](https://dsdevlabsh.github.io/petman-support/).
